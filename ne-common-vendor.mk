@@ -149,7 +149,6 @@ PRODUCT_PACKAGES += \
     libsystemcontrolservice_recovery \
     vendor.amlogic.hardware.systemcontrol@1.0_recovery \
     vendor.amlogic.hardware.systemcontrol@1.1_recovery \
-    amlogic_fbc_lib \
     com.google.android.widevine.nonupdatable \
     droidlogic.software.core \
     android.hardware.boot-service.droidlogic.xml \
