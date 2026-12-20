@@ -19,7 +19,6 @@ PRODUCT_COPY_FILES += \
     vendor/amlogic/ne-common/proprietary/vendor/etc/init/android.hardware.audio.service-droidlogic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.audio.service-droidlogic.rc \
     vendor/amlogic/ne-common/proprietary/vendor/etc/init/android.hardware.bluetooth@1.1-service-droidlogic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.bluetooth@1.1-service-droidlogic.rc \
     vendor/amlogic/ne-common/proprietary/vendor/etc/init/android.hardware.boot-service.droidlogic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.boot-service.droidlogic.rc \
-    vendor/amlogic/ne-common/proprietary/vendor/etc/init/android.hardware.gatekeeper-service.amlogic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gatekeeper-service.amlogic.rc \
     vendor/amlogic/ne-common/proprietary/vendor/etc/init/android.hardware.graphics.allocator-V2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator-V2-service.rc \
     vendor/amlogic/ne-common/proprietary/vendor/etc/init/android.hardware.graphics.composer@3.2-service.droidlogic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.composer@3.2-service.droidlogic.rc \
     vendor/amlogic/ne-common/proprietary/vendor/etc/init/bluetooth.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/bluetooth.rc \
@@ -105,7 +104,6 @@ PRODUCT_PACKAGES += \
     libsonic_ext \
     libsystemcontrolservice \
     libtee_load_video_fw \
-    libteec \
     libvendor_c2common \
     libvendor_c2componentstore \
     libvideotunnel \
@@ -130,7 +128,6 @@ PRODUCT_PACKAGES += \
     com.google.android.widevine.nonupdatable \
     droidlogic.software.core \
     android.hardware.boot-service.droidlogic.xml \
-    android.hardware.gatekeeper-service.amlogic.xml \
     android.hardware.graphics.composer@3.2-service.droidlogic.xml \
     manifest_allocator.xml \
     manifest_mapper.xml \
@@ -141,7 +138,6 @@ PRODUCT_PACKAGES += \
     android.hardware.audio.service-droidlogic \
     android.hardware.bluetooth@1.1-service-droidlogic \
     android.hardware.boot-service \
-    android.hardware.gatekeeper-service.amlogic \
     android.hardware.graphics.allocator-service \
     android.hardware.graphics.composer@3.2-service.droidlogic \
     modules_load \
