@@ -7,7 +7,6 @@ PRODUCT_SOONG_NAMESPACES += \
 
 PRODUCT_COPY_FILES += \
     vendor/amlogic/ne-common/proprietary/recovery/system/etc/init/android.hardware.boot-service.droidlogic_recovery.rc:$(TARGET_COPY_OUT_RECOVERY)/root/system/etc/init/android.hardware.boot-service.droidlogic_recovery.rc \
-    vendor/amlogic/ne-common/proprietary/recovery/system/etc/init/android.hardware.fastboot-service.amlogic_recovery.rc:$(TARGET_COPY_OUT_RECOVERY)/root/system/etc/init/android.hardware.fastboot-service.amlogic_recovery.rc \
     vendor/amlogic/ne-common/proprietary/vendor/etc/bluetooth/auto_pairing.conf:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth/auto_pairing.conf \
     vendor/amlogic/ne-common/proprietary/vendor/etc/bluetooth/blacklist.conf:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth/blacklist.conf \
     vendor/amlogic/ne-common/proprietary/vendor/etc/bluetooth/bt_vendor.conf:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth/bt_vendor.conf \
@@ -164,7 +163,6 @@ PRODUCT_PACKAGES += \
     thermal.xml \
     vendor.amlogic.hardware.screencontrol@1.0.xml \
     android.hardware.boot-service_recovery.droidlogic.xml \
-    android.hardware.fastboot-service.amlogic.xml \
     dolby_fw_dolbyms12 \
     android.hardware.audio.service-droidlogic \
     android.hardware.bluetooth@1.1-service-droidlogic \
@@ -192,7 +190,6 @@ PRODUCT_PACKAGES += \
     tee_provision \
     tspacktest \
     android.hardware.boot-service_recovery \
-    android.hardware.fastboot-service.amlogic_recovery \
     systemcontrol_static
 
 PRODUCT_PACKAGES += \

@@ -3039,15 +3039,6 @@ prebuilt_etc_xml {
     recovery: true,
 }
 
-prebuilt_etc_xml {
-    name: "android.hardware.fastboot-service.amlogic.xml",
-    owner: "amlogic",
-    src: "proprietary/recovery/system/etc/vintf/manifest/android.hardware.fastboot-service.amlogic.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    recovery: true,
-}
-
 cc_prebuilt_binary {
     name: "dolby_fw_dolbyms12",
     owner: "amlogic",
@@ -3907,42 +3898,6 @@ cc_prebuilt_binary {
                 "libz",
                 "vendor.amlogic.hardware.systemcontrol@1.0",
                 "vendor.amlogic.hardware.systemcontrol@1.1",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    recovery: true,
-}
-
-cc_prebuilt_binary {
-    name: "android.hardware.fastboot-service.amlogic_recovery",
-    owner: "amlogic",
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/recovery/system/bin/hw/android.hardware.fastboot-service.amlogic_recovery",
-            ],
-            shared_libs: [
-                "libbase",
-                "libext4_utils",
-                "libfs_mgr",
-                "libhidlbase",
-                "libbinder_ndk",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "android.hardware.fastboot@1.0",
-                "android.hardware.fastboot@1.1",
-                "android.hardware.fastboot-V1-ndk",
                 "libc++",
                 "libc",
                 "libm",
