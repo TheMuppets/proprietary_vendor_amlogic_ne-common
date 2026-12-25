@@ -23,8 +23,6 @@ PRODUCT_COPY_FILES += \
     vendor/amlogic/ne-common/proprietary/vendor/etc/init/android.hardware.graphics.allocator-V2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator-V2-service.rc \
     vendor/amlogic/ne-common/proprietary/vendor/etc/init/android.hardware.graphics.composer@3.2-service.droidlogic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.composer@3.2-service.droidlogic.rc \
     vendor/amlogic/ne-common/proprietary/vendor/etc/init/android.hardware.media.c2@1.2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.media.c2@1.2-service.rc \
-    vendor/amlogic/ne-common/proprietary/vendor/etc/init/android.hardware.tv.hdmi.cec-service.droidlogic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.tv.hdmi.cec-service.droidlogic.rc \
-    vendor/amlogic/ne-common/proprietary/vendor/etc/init/android.hardware.tv.hdmi.connection-service.droidlogic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.tv.hdmi.connection-service.droidlogic.rc \
     vendor/amlogic/ne-common/proprietary/vendor/etc/init/bluetooth.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/bluetooth.rc \
     vendor/amlogic/ne-common/proprietary/vendor/etc/init/irblaster1.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/irblaster1.rc \
     vendor/amlogic/ne-common/proprietary/vendor/etc/init/modules_load.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/modules_load.rc \
@@ -91,7 +89,6 @@ PRODUCT_PACKAGES += \
     libfaad \
     libfbc \
     libge2d-2.0 \
-    libhdmi_cec \
     liblog_cout \
     libmad \
     libmediahal_dmabufmanage \
@@ -146,8 +143,6 @@ PRODUCT_PACKAGES += \
     android.hardware.gatekeeper-service.amlogic.xml \
     android.hardware.graphics.composer@3.2-service.droidlogic.xml \
     android.hardware.media.c2@1.2-service.xml \
-    android.hardware.tv.hdmi.cec-service.droidlogic.xml \
-    android.hardware.tv.hdmi.connection-service.droidlogic.xml \
     manifest_allocator.xml \
     manifest_mapper.xml \
     mapper.arm.xml \
@@ -161,8 +156,6 @@ PRODUCT_PACKAGES += \
     android.hardware.graphics.allocator-service \
     android.hardware.graphics.composer@3.2-service.droidlogic \
     android.hardware.media.c2@1.2-service \
-    android.hardware.tv.hdmi.cec-service.droidlogic \
-    android.hardware.tv.hdmi.connection-service.droidlogic \
     modules_load \
     remotecfg \
     resmanload \

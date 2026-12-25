@@ -1408,34 +1408,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libhdmi_cec",
-    owner: "amlogic",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libhdmi_cec.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libutils",
-                "liblog",
-                "libbinder",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "liblog_cout",
     owner: "amlogic",
     strip: {
@@ -2913,24 +2885,6 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
-    name: "android.hardware.tv.hdmi.cec-service.droidlogic.xml",
-    owner: "amlogic",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.tv.hdmi.cec-service.droidlogic.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "android.hardware.tv.hdmi.connection-service.droidlogic.xml",
-    owner: "amlogic",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.tv.hdmi.connection-service.droidlogic.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
     name: "manifest_allocator.xml",
     owner: "amlogic",
     src: "proprietary/vendor/etc/vintf/manifest/manifest_allocator.xml",
@@ -3254,73 +3208,6 @@ cc_prebuilt_binary {
                 "libhidlbase",
                 "libbinder",
                 "libvendor_c2componentstore",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "android.hardware.tv.hdmi.cec-service.droidlogic",
-    owner: "amlogic",
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/bin/hw/android.hardware.tv.hdmi.cec-service.droidlogic",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "liblog",
-                "libbase",
-                "libutils",
-                "libcutils",
-                "libhardware",
-                "libhidlbase",
-                "android.hardware.tv.hdmi.cec-V1-ndk",
-                "libhdmi_cec",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "android.hardware.tv.hdmi.connection-service.droidlogic",
-    owner: "amlogic",
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/bin/hw/android.hardware.tv.hdmi.connection-service.droidlogic",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "liblog",
-                "libbase",
-                "libutils",
-                "libhardware",
-                "libhidlbase",
-                "android.hardware.tv.hdmi.connection-V1-ndk",
-                "libhdmi_cec",
                 "libc++",
                 "libc",
                 "libm",
