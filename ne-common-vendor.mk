@@ -6,7 +6,6 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/amlogic/ne-common
 
 PRODUCT_COPY_FILES += \
-    vendor/amlogic/ne-common/proprietary/recovery/system/etc/init/android.hardware.boot-service.droidlogic_recovery.rc:$(TARGET_COPY_OUT_RECOVERY)/root/system/etc/init/android.hardware.boot-service.droidlogic_recovery.rc \
     vendor/amlogic/ne-common/proprietary/vendor/etc/bluetooth/auto_pairing.conf:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth/auto_pairing.conf \
     vendor/amlogic/ne-common/proprietary/vendor/etc/bluetooth/blacklist.conf:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth/blacklist.conf \
     vendor/amlogic/ne-common/proprietary/vendor/etc/bluetooth/bt_vendor.conf:$(TARGET_COPY_OUT_VENDOR)/etc/bluetooth/bt_vendor.conf \
@@ -18,7 +17,6 @@ PRODUCT_COPY_FILES += \
     vendor/amlogic/ne-common/proprietary/vendor/etc/gralloc/vpu.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gralloc/vpu.xml \
     vendor/amlogic/ne-common/proprietary/vendor/etc/init/android.hardware.audio.service-droidlogic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.audio.service-droidlogic.rc \
     vendor/amlogic/ne-common/proprietary/vendor/etc/init/android.hardware.bluetooth@1.1-service-droidlogic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.bluetooth@1.1-service-droidlogic.rc \
-    vendor/amlogic/ne-common/proprietary/vendor/etc/init/android.hardware.boot-service.droidlogic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.boot-service.droidlogic.rc \
     vendor/amlogic/ne-common/proprietary/vendor/etc/init/android.hardware.graphics.allocator-V2-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.allocator-V2-service.rc \
     vendor/amlogic/ne-common/proprietary/vendor/etc/init/android.hardware.graphics.composer@3.2-service.droidlogic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.graphics.composer@3.2-service.droidlogic.rc \
     vendor/amlogic/ne-common/proprietary/vendor/etc/init/bluetooth.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/bluetooth.rc \
@@ -127,17 +125,14 @@ PRODUCT_PACKAGES += \
     vendor.amlogic.hardware.systemcontrol@1.1_recovery \
     com.google.android.widevine.nonupdatable \
     droidlogic.software.core \
-    android.hardware.boot-service.droidlogic.xml \
     android.hardware.graphics.composer@3.2-service.droidlogic.xml \
     manifest_allocator.xml \
     manifest_mapper.xml \
     mapper.arm.xml \
     vendor.amlogic.hardware.screencontrol@1.0.xml \
-    android.hardware.boot-service_recovery.droidlogic.xml \
     dolby_fw_dolbyms12 \
     android.hardware.audio.service-droidlogic \
     android.hardware.bluetooth@1.1-service-droidlogic \
-    android.hardware.boot-service \
     android.hardware.graphics.allocator-service \
     android.hardware.graphics.composer@3.2-service.droidlogic \
     modules_load \
@@ -152,7 +147,6 @@ PRODUCT_PACKAGES += \
     tee_preload_fw \
     tee_provision \
     tspacktest \
-    android.hardware.boot-service_recovery \
     systemcontrol_static
 
 PRODUCT_PACKAGES += \

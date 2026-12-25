@@ -2694,15 +2694,6 @@ dex_import {
 }
 
 prebuilt_etc_xml {
-    name: "android.hardware.boot-service.droidlogic.xml",
-    owner: "amlogic",
-    src: "proprietary/vendor/etc/vintf/manifest/android.hardware.boot-service.droidlogic.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
     name: "android.hardware.graphics.composer@3.2-service.droidlogic.xml",
     owner: "amlogic",
     src: "proprietary/vendor/etc/vintf/manifest/android.hardware.graphics.composer@3.2-service.droidlogic.xml",
@@ -2745,15 +2736,6 @@ prebuilt_etc_xml {
     filename_from_src: true,
     sub_dir: "vintf/manifest",
     soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "android.hardware.boot-service_recovery.droidlogic.xml",
-    owner: "amlogic",
-    src: "proprietary/recovery/system/etc/vintf/manifest/android.hardware.boot-service_recovery.droidlogic.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    recovery: true,
 }
 
 cc_prebuilt_binary {
@@ -2831,42 +2813,6 @@ cc_prebuilt_binary {
                 "android.hardware.bluetooth@1.0-impl",
                 "android.hardware.bluetooth@1.1",
                 "android.hardware.bluetooth@1.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "android.hardware.boot-service",
-    owner: "amlogic",
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/bin/hw/android.hardware.boot-service",
-            ],
-            shared_libs: [
-                "liblog",
-                "libbase",
-                "libbinder_ndk",
-                "android.hardware.boot@1.1",
-                "android.hardware.boot-V1-ndk",
-                "libsystemcontrolservice",
-                "libcutils",
-                "libutils",
-                "libz",
-                "vendor.amlogic.hardware.systemcontrol@1.0",
-                "vendor.amlogic.hardware.systemcontrol@1.1",
                 "libc++",
                 "libc",
                 "libm",
@@ -3325,42 +3271,6 @@ cc_prebuilt_binary {
     },
     prefer: true,
     soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "android.hardware.boot-service_recovery",
-    owner: "amlogic",
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/recovery/system/bin/hw/android.hardware.boot-service_recovery",
-            ],
-            shared_libs: [
-                "liblog",
-                "libbase",
-                "libbinder_ndk",
-                "android.hardware.boot@1.1",
-                "android.hardware.boot-V1-ndk",
-                "libsystemcontrolservice",
-                "libcutils",
-                "libutils",
-                "libz",
-                "vendor.amlogic.hardware.systemcontrol@1.0",
-                "vendor.amlogic.hardware.systemcontrol@1.1",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    recovery: true,
 }
 
 cc_prebuilt_binary {
