@@ -29,7 +29,6 @@ PRODUCT_COPY_FILES += \
     vendor/amlogic/ne-common/proprietary/vendor/etc/init/android.hardware.usb.gadget-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.usb.gadget-service.rc \
     vendor/amlogic/ne-common/proprietary/vendor/etc/init/bluetooth.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/bluetooth.rc \
     vendor/amlogic/ne-common/proprietary/vendor/etc/init/irblaster1.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/irblaster1.rc \
-    vendor/amlogic/ne-common/proprietary/vendor/etc/init/memtrack-amlogic.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/memtrack-amlogic.rc \
     vendor/amlogic/ne-common/proprietary/vendor/etc/init/modules_load.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/modules_load.rc \
     vendor/amlogic/ne-common/proprietary/vendor/etc/init/power.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/power.rc \
     vendor/amlogic/ne-common/proprietary/vendor/etc/init/screencontrol.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/screencontrol.rc \
@@ -110,7 +109,6 @@ PRODUCT_PACKAGES += \
     libmediahal_videodec \
     libmediaproxy_consumer \
     libmediaproxy_producer \
-    libmemtrack-amlogic \
     libmeson_display_adapter_remote \
     libmeson_display_service \
     libmeson_mode_policy \
@@ -159,7 +157,6 @@ PRODUCT_PACKAGES += \
     manifest_allocator.xml \
     manifest_mapper.xml \
     mapper.arm.xml \
-    memtrack-amlogic.xml \
     thermal.xml \
     vendor.amlogic.hardware.screencontrol@1.0.xml \
     android.hardware.boot-service_recovery.droidlogic.xml \
@@ -171,7 +168,6 @@ PRODUCT_PACKAGES += \
     android.hardware.graphics.allocator-service \
     android.hardware.graphics.composer@3.2-service.droidlogic \
     android.hardware.media.c2@1.2-service \
-    android.hardware.memtrack-service.droidlogic \
     android.hardware.thermal-service.droidlogic \
     android.hardware.tv.hdmi.cec-service.droidlogic \
     android.hardware.tv.hdmi.connection-service.droidlogic \
