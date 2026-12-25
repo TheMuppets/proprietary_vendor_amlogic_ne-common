@@ -38,7 +38,6 @@ PRODUCT_COPY_FILES += \
     vendor/amlogic/ne-common/proprietary/vendor/etc/init/tee_hdcp.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tee_hdcp.rc \
     vendor/amlogic/ne-common/proprietary/vendor/etc/init/tee_key_inject.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tee_key_inject.rc \
     vendor/amlogic/ne-common/proprietary/vendor/etc/init/tee_preload_fw.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tee_preload_fw.rc \
-    vendor/amlogic/ne-common/proprietary/vendor/etc/init/thermal.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/thermal.rc \
     vendor/amlogic/ne-common/proprietary/vendor/etc/mali_platform.config:$(TARGET_COPY_OUT_VENDOR)/etc/mali_platform.config \
     vendor/amlogic/ne-common/proprietary/vendor/etc/permissions/android.software.cant_save_state.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.cant_save_state.xml \
     vendor/amlogic/ne-common/proprietary/vendor/etc/permissions/droidlogic.software.core.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/droidlogic.software.core.xml \
@@ -49,7 +48,6 @@ PRODUCT_COPY_FILES += \
     vendor/amlogic/ne-common/proprietary/vendor/etc/seccomp_policy/mediacodec.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/mediacodec.policy \
     vendor/amlogic/ne-common/proprietary/vendor/etc/seccomp_policy/mediaextractor.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/mediaextractor.policy \
     vendor/amlogic/ne-common/proprietary/vendor/etc/seccomp_policy/mediaswcodec.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/mediaswcodec.policy \
-    vendor/amlogic/ne-common/proprietary/vendor/etc/thermal_info_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/thermal_info_config.json \
     vendor/amlogic/ne-common/proprietary/vendor/lib/ms12/libdolbyms12.so:$(TARGET_COPY_OUT_VENDOR)/lib/ms12/libdolbyms12.so
 
 PRODUCT_PACKAGES += \
@@ -157,7 +155,6 @@ PRODUCT_PACKAGES += \
     manifest_allocator.xml \
     manifest_mapper.xml \
     mapper.arm.xml \
-    thermal.xml \
     vendor.amlogic.hardware.screencontrol@1.0.xml \
     android.hardware.boot-service_recovery.droidlogic.xml \
     dolby_fw_dolbyms12 \
@@ -168,7 +165,6 @@ PRODUCT_PACKAGES += \
     android.hardware.graphics.allocator-service \
     android.hardware.graphics.composer@3.2-service.droidlogic \
     android.hardware.media.c2@1.2-service \
-    android.hardware.thermal-service.droidlogic \
     android.hardware.tv.hdmi.cec-service.droidlogic \
     android.hardware.tv.hdmi.connection-service.droidlogic \
     android.hardware.usb-service.droidlogic \

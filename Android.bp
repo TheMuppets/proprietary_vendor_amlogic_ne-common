@@ -2976,15 +2976,6 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
-    name: "thermal.xml",
-    owner: "amlogic",
-    src: "proprietary/vendor/etc/vintf/manifest/thermal.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
     name: "vendor.amlogic.hardware.screencontrol@1.0.xml",
     owner: "amlogic",
     src: "proprietary/vendor/etc/vintf/manifest/vendor.amlogic.hardware.screencontrol@1.0.xml",
@@ -3281,37 +3272,6 @@ cc_prebuilt_binary {
                 "libhidlbase",
                 "libbinder",
                 "libvendor_c2componentstore",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "android.hardware.thermal-service.droidlogic",
-    owner: "amlogic",
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/bin/hw/android.hardware.thermal-service.droidlogic",
-            ],
-            shared_libs: [
-                "libbase",
-                "libbinder_ndk",
-                "android.hardware.thermal-V1-ndk",
-                "libutils",
-                "libcutils",
-                "libjsoncpp",
                 "libc++",
                 "libc",
                 "libm",
