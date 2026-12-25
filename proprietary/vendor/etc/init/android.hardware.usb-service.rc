@@ -1,4 +1,0 @@
-service vendor.usb_droidlogic /vendor/bin/hw/android.hardware.usb-service.droidlogic
-    class hal
-    user system
-    group system
