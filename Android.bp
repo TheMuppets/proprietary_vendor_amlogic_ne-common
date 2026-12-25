@@ -2977,15 +2977,6 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
-    name: "dumpstate-default.droidlogic.xml",
-    owner: "amlogic",
-    src: "proprietary/vendor/etc/vintf/manifest/dumpstate-default.droidlogic.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
     name: "manifest_allocator.xml",
     owner: "amlogic",
     src: "proprietary/vendor/etc/vintf/manifest/manifest_allocator.xml",
@@ -3168,39 +3159,6 @@ cc_prebuilt_binary {
                 "libz",
                 "vendor.amlogic.hardware.systemcontrol@1.0",
                 "vendor.amlogic.hardware.systemcontrol@1.1",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "android.hardware.dumpstate-service.droidlogic",
-    owner: "amlogic",
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/bin/hw/android.hardware.dumpstate-service.droidlogic",
-            ],
-            shared_libs: [
-                "libbase",
-                "libz",
-                "libbinder_ndk",
-                "libcutils",
-                "libdumpstateutil",
-                "liblog",
-                "libutils",
-                "android.hardware.dumpstate-V1-ndk",
                 "libc++",
                 "libc",
                 "libm",
