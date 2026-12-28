@@ -5,6 +5,7 @@
 soong_namespace {
     imports: [
         "device/amlogic/ne-common",
+        "hardware/amlogic",
     ],
 }
 
@@ -817,138 +818,6 @@ cc_prebuilt_library_shared {
                 "libamlresampler",
                 "libaudioutils",
                 "libamaudioutils_boot",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libamlaudiohal.7.0",
-    owner: "amlogic",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libamlaudiohal.7.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libamlaudiohal@7.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libamlaudiohal@7.0",
-    owner: "amlogic",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libamlaudiohal@7.0.so",
-            ],
-            shared_libs: [
-                "android.media.audio.common.types-V5-cpp",
-                "av-types-aidl-cpp",
-                "libamlaudiohal_deathhandler@7.0",
-                "libaudioclient_aidl_conversion",
-                "libaudiofoundation",
-                "libaudioutils",
-                "libbase",
-                "libbinder",
-                "libcutils",
-                "libfmq",
-                "libhardware",
-                "libhidlbase",
-                "libhidlmemory",
-                "liblog",
-                "libutils",
-                "android.hardware.audio@7.0",
-                "android.hardware.audio@7.0-util",
-                "android.hardware.audio.common-util",
-                "android.hardware.audio.common@7.0",
-                "android.hardware.audio.common@7.0-util",
-                "android.hardware.audio.effect@7.0",
-                "android.hardware.audio.effect@7.0-util",
-                "android.hidl.allocator@1.0",
-                "android.hidl.memory@1.0",
-                "libmedia_helper",
-                "libamlmediautils@7.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libamlaudiohal_deathhandler@7.0",
-    owner: "amlogic",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libamlaudiohal_deathhandler@7.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libamlmediautils@7.0",
-    owner: "amlogic",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libamlmediautils@7.0.so",
-            ],
-            shared_libs: [
-                "libbinder",
-                "liblog",
-                "libutils",
                 "libc++",
                 "libc",
                 "libm",
